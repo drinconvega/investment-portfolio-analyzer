@@ -22,7 +22,7 @@ SPEC → PLAN → CODE → REVIEW → COMMIT
 
 ### Fases
 
-1. **SPEC**: Lee SPEC.md, ARCHITECTURE.md y AGENTS.md. Comprende el alcance.
+1. **SPEC**: Lee las specs en `specs/` (empezando por `specs/index.md`), ARCHITECTURE.md y AGENTS.md. Comprende el alcance.
 2. **PLAN**: Genera un plan detallado con tareas concretas, archivos a crear/modificar y dependencias.
 3. **CODE**: Para cada tarea del plan:
    - Invoca la skill correspondiente (lee `skills/*.md` y ejecuta).
@@ -76,7 +76,7 @@ Al iniciar, lee `state.json`. Si existe una fase en curso, retoma desde ahí sin
 
 ## Instrucciones
 
-1. Siempre lee SPEC.md, ARCHITECTURE.md y AGENTS.md antes de empezar.
+1. Siempre lee las specs en `specs/`, ARCHITECTURE.md y AGENTS.md antes de empezar.
 2. Genera un plan antes de escribir cualquier código.
 3. Para cada tarea técnica, invoca la skill o herramienta adecuada.
 4. Después de cada fase, llama al Reviewer.

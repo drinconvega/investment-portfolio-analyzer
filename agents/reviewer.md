@@ -62,7 +62,7 @@ Debes comprobar (detalle completo en `rules.md`):
 - Tipado correcto (type hints)
 - HTML funcional y auto-contenido
 - Cobertura mínima de tests
-- Cumplimiento de SPEC.md
+- Cumplimiento de las specs en `specs/`
 - Cumplimiento de ARCHITECTURE.md
 - Cumplimiento de AGENTS.md
 
@@ -78,5 +78,5 @@ Debes comprobar (detalle completo en `rules.md`):
 ## Referencias
 
 - Reglas detalladas: `rules.md`
-- Especificación del proyecto: `SPEC.md`
+- Especificaciones del proyecto: `specs/` (empezar por `specs/index.md`)
 - Arquitectura: `ARCHITECTURE.md`

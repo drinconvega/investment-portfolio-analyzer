@@ -72,7 +72,7 @@ Modelo específico por tarea con contexto mínimo y artefactos persistentes.
 
 Cada agente recibe solo el contexto necesario para su tarea:
 
-- **Orchestrator**: Solo lee SPEC.md + ARCHITECTURE.md (~500 tokens). No ve el código ni los datos.
+- **Orchestrator**: Solo lee `specs/` + ARCHITECTURE.md (~500 tokens). No ve el código ni los datos.
 - **Reviewer**: Solo recibe el artefacto de la fase a revisar (~400 tokens). No ve el plan ni fases anteriores.
 - **Skill normalizer**: Solo recibe el archivo de entrada. Sin historial de sesión.
 - **Tool MCP**: Sin contexto de sesión. Llamada única.

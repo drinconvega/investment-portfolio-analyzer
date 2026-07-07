@@ -54,7 +54,7 @@ Para que una IA reproduzca este proyecto desde cero:
 
 Proporciona estos archivos a la IA en orden:
 
-1. `SPEC.md` — Qué hay que construir
+1. `specs/` — Especificaciones del proyecto (empezar por `specs/index.md`)
 2. `ARCHITECTURE.md` — Cómo está construido
 3. `AGENTS.md` — Este documento
 4. `agents/orchestrator.md` — Instrucciones del Orchestrator
@@ -67,7 +67,7 @@ Proporciona estos archivos a la IA en orden:
 La IA (actuando como Orchestrator) debe ejecutar:
 
 ```
-FASE 1: Leer SPEC.md y ARCHITECTURE.md
+FASE 1: Leer specs/ (especialmente specs/001-core.md) y ARCHITECTURE.md
 FASE 2: Generar PLAN detallado
 FASE 3: Implementar skill portfolio-normalizer
 FASE 4: Implementar tools (MCP + Mock)

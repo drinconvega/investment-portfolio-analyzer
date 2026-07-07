@@ -56,7 +56,8 @@ pytest tests/ -v
 
 | Archivo | Descripción |
 |---------|-------------|
-| `SPEC.md` | Especificación completa del proyecto |
+| `specs/index.md` | Índice de especificaciones del proyecto |
+| `specs/001-core.md` | Especificación base (22 RF, 8 RNF) |
 | `ARCHITECTURE.md` | Arquitectura y modelos por tarea |
 | `AGENTS.md` | Instalación, uso y reproducción con IA |
 | `agents/orchestrator.md` | Instrucciones del agente Orchestrator |

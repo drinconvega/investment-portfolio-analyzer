@@ -50,7 +50,7 @@
 | RNF-03  | Testing: Pytest con cobertura mínima del 80 %. |
 | RNF-04  | Tipado: Type hints en todas las funciones. |
 | RNF-05  | Código modular: separación clara entre agentes, skills, herramientas y lógica de negocio. |
-| RNF-06  | Documentación: SPEC.md, ARCHITECTURE.md, AGENTS.md, EFFICIENCY.md obligatorios. |
+| RNF-06  | Documentación: specs/001-core.md, ARCHITECTURE.md, AGENTS.md, EFFICIENCY.md obligatorios. |
 | RNF-07  | Sin dependencias externas no justificadas. |
 | RNF-08  | El dashboard HTML debe ser visualizable directamente en navegador (sin servidor). |
 
@@ -211,7 +211,7 @@ Ver EFFICIENCY.md para detalle cuantificable.
 | Archivo | Descripción |
 |---------|-------------|
 | `README.md` | Qué hace el producto |
-| `SPEC.md` | Este documento |
+| `specs/001-core.md` | Especificación base del proyecto |
 | `ARCHITECTURE.md` | Cómo está construido (modelos por tarea) |
 | `AGENTS.md` | Instalar, usar y reproducir con IA |
 | `agents/orchestrator.md` | Rol, modelo, bucle y gates |

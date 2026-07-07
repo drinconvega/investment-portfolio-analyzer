@@ -52,11 +52,12 @@
 - Mínimo 80 % de cobertura en `src/normalizer/`.
 - Al menos un test de integración que ejecute el flujo completo.
 
-## 8. Cumplimiento de SPEC
+## 8. Cumplimiento de Specs
 
-- Todos los requisitos funcionales RF-01 a RF-22 tienen implementación.
-- Los requisitos no funcionales RNF-01 a RNF-08 se cumplen.
+- Todos los requisitos funcionales y no funcionales definidos en `specs/` están implementados.
+- Para la spec core: RF-01 a RF-22 y RNF-01 a RNF-08.
 - No hay funcionalidades no especificadas que añadan complejidad innecesaria.
+- Cada nueva feature debe tener su spec en `specs/` antes de implementarse.
 
 ## 9. Cumplimiento de ARCHITECTURE
 
@@ -75,7 +76,7 @@
 ## Checklist de Revisión
 
 ```
-[ ] RF-01: Entrada múltiples formatos
+[ ] RF-01: Entrada múltiples formatos (especificado en specs/001-core.md)
 [ ] RF-02: Validación ISIN, nombre, importe
 [ ] RF-03: Rechazo ISIN inválido, importe <= 0, duplicados
 [ ] RF-04: JSON normalizado con esquema fijo

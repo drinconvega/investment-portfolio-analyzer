@@ -66,7 +66,7 @@ El archivo `orchestrator.md` contiene:
 La IA que actúa como Orchestrator lee este archivo .md y ejecuta el flujo según las instrucciones.
 
 **Flujo interno del Orchestrator**:
-1. Lee SPEC.md y construye plan inicial.
+1. Lee las specs en `specs/` (especialmente `specs/001-core.md`) y construye plan inicial.
 2. Para cada tarea del plan: invoca skill o herramienta.
 3. Tras cada fase, llama al Reviewer con el artefacto generado.
 4. Si Reviewer → FAIL: cicla con feedback.
